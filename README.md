@@ -36,7 +36,7 @@ branch (the ceiling kept at every step), the ceiling c ⊕ v = c with fixed poin
 radius, the stabilizer (2Φ−1)2 = 5 and the exact ghost-recursion beat (x + 1/x)2 = x2 + 2 + 1/x2. 
 The golden damping structure performs control using ghost-recursion = RHERE WE HAVE  PHI AGENTE EQUALIZING USING PHI - to manage the set; the additional equality is the result,Thi enabling 3D resolution—a result of the mathematical clarity achieved within a reproducible and testable model.
 
-                                        =TURING NAVIER-STOKES & THE TURING MACHINE=
+                                        =NAVIER-STOKES & THE TURING MACHINE=
 										
 Why does the motion of the flow not fail, and why do the directions end up balancing the whole system? The answer is the same as the one I formulated for the Turing Machine: the "ghost equation" *is* the Turing Machine, and it does not fail—there is no "machine" [separate from the equation]. Similarly, in Navier-Stokes, the motion of fluids is controlled by "ghost-recursion"; the balancing of the various fluids is governed by the balancing of the terms within the ghost equation—in other words, the equation itself is the machine, and it does not fail. If it were to fail, there would be no motion.
 
