@@ -3,10 +3,10 @@ THIS ANSWER IS UNDER CONTRUCTION - ONLY TEHE PAPER AND LEAN TEST ARE READY - IT 
 NAVIER STROKES SOLVED VIA THE  GHOST EQUATION (Vs-OPENAI)-OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM/
 The solution for Stokes flow is (the equalization of velocities) by means of a "ghost recursion."
  MATÉRIA E ENERGIA =
-                                    GHOST RECURION VERSUS EQUALIZAÇAO
+                                    =GHOST RECURION VERSUS EQUALIZAÇAO=
                GHOST EQUATION BASE: x = (x +1/x) +x ...+ x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n 
 			   .
-			                               'EQUALIZAÇAO'
+			                             =EQUALIZAÇAO=
 										   
 GHOST EQUATION BASE: x = (x +1/x) +x ...+ x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n 
 WHEN ALL THE EQUATION TERMS ARE THE SAME . ALL EQUIVALENT : X ≡ (x + 1/x) ... . 
@@ -21,7 +21,7 @@ the sum tower climbs by √5, the difference tower freezes). This round re-execu
 independently: 16 exact checks, 16 PASS, zero rounding (integer pairs in Z[Φ] + mpmath 40 digits). The precise
 reading of the ghost chain: the terms do not become numerically identical — they all live in the same linear plane,
 and the difference family freezes numerically at the golden point.
-                                                   ghost-recursion AND  LEAN RESULT                          
+                                                   =ghost-recursion AND  LEAN RESULT=                         
 the energy identity in the exact discrete form (monotone dissipation), the danger model ω′ = ω2 (ω_k = ω0^(2^k),
 blow-up proven), the free branch ω_{k+1} = ω_k + ω_{k−1} (escalating, dominated, exceeds any bound), the brake
 branch (the ceiling kept at every step), the ceiling c ⊕ v = c with fixed points exactly ±c, the torsion preserving the
@@ -29,7 +29,7 @@ radius, the stabilizer (2Φ−1)2 = 5 and the exact ghost-recursion beat (x + 1/
 The golden damping structure performs control using ghost-recursion to manage the set; the additional equality is the result,, enabling 3D resolution—a result of the mathematical clarity achieved within a reproducible and testable model.
                                         
 .
-                                  WHY OPENAI-S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM?
+                                  =WHY OPENAI-S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM?=
  OpenAI’s response is not yet accepted as a definitive solution to the Millennium Prize Problem for three main reasons: discrepancies between the paper and its verification in Lean, the use of an external force (a loophole in the rules), and a lack of peer review.
 1. The Lean code does not prove exactly what is in the paper
 
