@@ -1,5 +1,5 @@
        Formal Verification of 3D Navier–Stokes Regularity via Phi-Zero Mathematics in Lean 4
-             GAINST (Vs-OPENAI)-OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM
+             AGAINST (Vs-OPENAI)-OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM
 'The solution for Stokes flow is (the equalization of velocities) by means of a "ghost recursion.".'
 
 
