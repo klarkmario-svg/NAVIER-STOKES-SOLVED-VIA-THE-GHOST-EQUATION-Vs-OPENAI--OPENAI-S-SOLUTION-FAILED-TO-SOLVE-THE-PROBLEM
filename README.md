@@ -80,7 +80,7 @@ This repository contains the formalization and machine-checked proof of NAVIER-S
 Repository Structure
 
 • paper.pdf — Complete mathematical paper detailing the theoretical definitions, lemmas, and main proof. 
-you can chck the papet here or at my zenodo : https://zenodo.org/records/25409165 initial version-the pdf is in the very end of that zenodo page. The version I put here contains the Lean audit of Lean resuts in the 'paper .pdf' dcument.
+you can chck the papet here or at my zenodo : https://zenodo.org/records/XXX initial version-the pdf is in the very end of that zenodo page. The version I put here contains the Lean audit of Lean resuts in the 'paper .pdf' dcument.
 
 • Definitions.lean — Standard mathematical formulation of the problem statement using standard Lean / Mathlib types.
 • TheoryBase.lean — Core definitions and auxiliary lemmas developed for this proof.
