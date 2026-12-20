@@ -6,7 +6,7 @@ The solution for Stokes flow is (the equalization of velocities) by means of a "
                                     GHOST RECURION VERSUS EQUALIZAÇAO
                GHOST EQUATION BASE: x = (x +1/x) +x ...+ x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n 
 			                               EQUALIZAÇAO
-                                   GHOST EQUATION BASE: x = (x +1/x) +x ...+ x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n 
+GHOST EQUATION BASE: x = (x +1/x) +x ...+ x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n 
 WHEN ALL THE EQUATION TERMS ARE THE SAME . ALL EQUIVALENT : X ≡ (x + 1/x) ... . 
 
 In the ghost equation, all terms are equal due to the ghost agent 'phi' do the  "golden damping" the structural equalization: the agent Φ lowers degrees, it does not uniformize values;—as previously detailed in the section on the = of mathematics  then:
