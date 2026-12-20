@@ -38,6 +38,7 @@ The golden damping structure performs control using ghost-recursion to manage th
                                         
 .
                                   =WHY OPENAI-S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM?=
+								  
  OpenAI’s response is not yet accepted as a definitive solution to the Millennium Prize Problem for three main reasons: discrepancies between the paper and its verification in Lean, the use of an external force (a loophole in the rules), and a lack of peer review.
 1. The Lean code does not prove exactly what is in the paper
 
