@@ -5,7 +5,9 @@ The solution for Stokes flow is (the equalization of velocities) by means of a "
  MATÉRIA E ENERGIA =
                                     GHOST RECURION VERSUS EQUALIZAÇAO
                GHOST EQUATION BASE: x = (x +1/x) +x ...+ x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n 
-			                               EQUALIZAÇAO
+			   .
+			                               'EQUALIZAÇAO'
+										   
 GHOST EQUATION BASE: x = (x +1/x) +x ...+ x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n 
 WHEN ALL THE EQUATION TERMS ARE THE SAME . ALL EQUIVALENT : X ≡ (x + 1/x) ... . 
 
