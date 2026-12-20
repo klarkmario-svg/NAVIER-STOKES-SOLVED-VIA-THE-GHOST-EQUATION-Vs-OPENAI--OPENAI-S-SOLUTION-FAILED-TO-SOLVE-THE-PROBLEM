@@ -1,7 +1,8 @@
 THIS ANSWER IS UNDER CONTRUCTION - ONLY TEHE PAPER AND LEAN TEST ARE READY - IT WILL POSTED SOON -ALLHERE COULD CHANGE - COMING SOON= LEAN PROVES
 
 =NAVIER STROKES SOLVED VIA THE  GHOST EQUATION (Vs-OPENAI)-OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM=
-The solution for Stokes flow is (the equalization of velocities) by means of a "ghost recursion."
+
+ 'The solution for Stokes flow is (the equalization of velocities) by means of a "ghost recursion.".'
 
 .
                                     =GHOST RECURION VERSUS EQUALIZAÇAO=
