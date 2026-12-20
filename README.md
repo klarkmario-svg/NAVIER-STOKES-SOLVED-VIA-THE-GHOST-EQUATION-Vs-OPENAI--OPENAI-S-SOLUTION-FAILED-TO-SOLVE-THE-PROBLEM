@@ -41,6 +41,33 @@ The official problem statement from the Clay Mathematics Institute (written by C
 • What physicists were most interested in (A and B): Proving the behavior of a fluid without an external force ("unforced"), evolving freely solely from its initial condition.
 • What OpenAI did (C and D): They constructed an artificial external force—a smooth, yet non-analytic profile consisting of impulses localized in both space and time—that "pushes" the fluid until it reaches infinite velocity (a "blow-up"). • The problem: Although options C and D are permitted under the prize’s official rules, many mathematicians view this approach as a kind of formal loophole; the method relies on this "manufactured" force and fails to resolve the "force-free" (unforced) case, which remains an open question.
 
+The distinction that organizes everything: verified is what is proven inside the core of Lean 4.14.0 in this package
+(no sorry, no own axiom, no native_decide) — the package executes and checks itself; declared is the author's
+structural reading, carried as a bridge (def : Prop) with the verified cores as audit anchors; registered is the
+numerical layer of the paper (floats, BPSW, benches), cited and re-executed where the kernel decides.
+To this picture add the difference between computing and understanding, which crosses the episodes the author
+reports. In Riemann: AIs and algorithms test trillions of zeros on the critical line and fit approximate formulas to
+locate primes, but Riemann's question is the structural reason linking the distribution of primes to the zeros of zeta
+— a deep connection between arithmetic and complex analysis that remains intact. In Yang–Mills: lattice
+simulations show that the mass is there — but the problem asks for the exact mathematical mechanism by which a
+massless theory generates it from the vacuum. In Navier–Stokes: the answer manufactured by computational brute
+force fulfills a formal loophole of the statement and does not explain the intrinsic nature of the equations. Finding a
+numerical answer or a technical shortcut is not the same as explaining the why of the mathematics.
+The AI answers are not fully closed for reasons this report details in each package. First: what the AIs verify is the
+executable layer of the registered theory — the model laws, the identities, the batteries — not the classical theorems
+in their problem formulations (Cubitt–Pérez-García–Wolf for the spectral gap, Wightman in R⁴ for Yang–Mills,
+the critical line for Riemann); the bridge between the executable layer and the classical statement is declared
+reading, not theorem. Second: the reported episodes (the mass in the gap proven by the AI without understanding
+the opening of the ghost equation; the comparison with raw computation) show that the AIs deliver the theorems of
+the model and stop before the step the problem asks. Third: whole layers depend on registration — probable
+primality (BPSW) of the large F(n), floating-point benches, calibrated constants (ΛQCD) — which Lean decides
+only in the exact integer shadows. Fourth: the classical statute remains open by definition — the seven Clay
+problems were not closed by this program, and each package carries that openness with honesty.
+What closes, therefore, is the executable layer: every claim marked «verified» in the tables of this report is
+re-executable by any reader with one command (./run_verify.sh), with tamper-proof integrity
+(MANIFEST.sha256), axiom audit and compiled batteries confronted byte by byte. It is this certificate — not a
+claim of classical closure — that the packages deliver.
+
 3. Lack of human review and the Clay Institute’s rules
 
 • Publication requirement: The Clay Institute requires any proposed solution to be published in a peer-reviewed scientific journal and to undergo a period of public scrutiny lasting at least two years before it can be officially recognized.
