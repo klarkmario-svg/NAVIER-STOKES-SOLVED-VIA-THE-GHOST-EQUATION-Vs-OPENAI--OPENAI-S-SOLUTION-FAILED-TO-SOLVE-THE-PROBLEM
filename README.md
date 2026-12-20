@@ -5,9 +5,13 @@ THIS ANSWER IS UNDER CONTRUCTION - ONLY TEHE PAPER AND LEAN TEST ARE READY - IT 
  'The solution for Stokes flow is (the equalization of velocities) by means of a "ghost recursion.".'
 
 .
+
+
                                     =GHOST RECURION VERSUS EQUALIZAÇAO=
                GHOST EQUATION BASE: x = (x +1/x) +x ...+ x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n 
 			   .
+
+			   
 			                             =EQUALIZAÇAO=
 										   
 GHOST EQUATION BASE: x = (x +1/x) +x ...+ x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n 
