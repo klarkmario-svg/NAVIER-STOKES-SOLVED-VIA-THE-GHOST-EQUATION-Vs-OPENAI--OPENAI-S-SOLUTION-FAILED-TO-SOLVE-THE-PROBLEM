@@ -2,6 +2,7 @@
              AGAINST (Vs-OPENAI)-OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM
 'The solution for Stokes flow is (the equalization of velocities) by means of a "ghost recursion.".'
 
+!!!TO BETTER UNDERSAND THE MATH SOLUTION PLEASE READ 'PAPER' AND 'Manual__Foundation' DOCS. FOCUS IN THE DEMONSTTRED SECTIONS AND IN THE OF PAPER IN RESULTS IN THE VERY END !!!
 
 How to Build and Verify
 Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
