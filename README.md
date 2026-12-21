@@ -4,6 +4,7 @@
 
  
 !!!TO BETTER UNDERSAND THE MATH SOLUTION PLEASE READ 'PAPER' AND MANUALS V0 E V1 OF PHI ZERO ANDGHOST EQUATION  FOUDATIONS::'Manual__Foundation' DOCS. FOCUS IN THE DEMONSTTRED SECTIONS AND IN THE OF PAPER IN RESULTS IN THE VERY END !!!
+                                            I AM CONSTANTLY INPRUVING THIS MATERIASL
 
 How to Build and Verify
 Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the
