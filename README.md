@@ -14,7 +14,7 @@ THE 4 LEAN TESTS MADE FOR THIS SOLUTION YOU CAN RUN FOR YOURSEL=
 
 #4 SUBMITTING THE ZIPPED LEAN CODE MADE BY ONE AI TO ANOTHER AI — we said nothing about the theories: we just submitted the package and asked to test the theory only.
 
-#5 Generate your own version of the test within the Lean framework by USING concepts from the theory IN MANUAL O  FUNDATIONS E FROM PAPER, or ask an AI to do it for you. - u.Build it yourself by applying the mathematical concepts presented here—as well as general mathematical principles and those found in the paper—and run the code in VS Code on your own PC.
+#5 Generate your own version of the test within the Lean framework by USING concepts from the theory IN MANUAL OF  FUNDATIONS E FROM PAPER - INCLUDING THE OFFICIAL QUESTION ACCORDING THE CLAY [MATHEMATICS INSTITUTE] OR ANOTHER INSTITUTION THAT EVALUATES THE PROBLEM , Build it yourself by applying the mathematical concepts presented here—as well as general mathematical principles and those found in the paper—and run the code in VS Code on your own PC.or ask an AI to do it for you, 
 
 
 
