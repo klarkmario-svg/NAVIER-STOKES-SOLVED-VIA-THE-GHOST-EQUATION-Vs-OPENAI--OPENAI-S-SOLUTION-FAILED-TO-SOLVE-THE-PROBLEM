@@ -1,5 +1,11 @@
        Formal Verification of 3D Navier–Stokes Regularity via Phi-Zero Mathematics in Lean 4
              AGAINST (Vs-OPENAI)-OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM
+			 .
+ 
+                                                                                    ATENTION
+!!!!!!Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay!!!!!!!!
+
+
 'The solution for Stokes flow is (the equalization of velocities) by means of a "ghost recursion.".'
 
  !!!TO BETTER UNDERSAND THE MATH SOLUTION PLEASE READ THE TEXTBELLOW , THR 'PAPER' AND MANUALS V0 E V1 OF PHI ZERO ANDGHOST EQUATION FOUDATIONS::'Manual__Foundation' DOCS. FOCUS IN THE DEMONSTTRED SECTIONS AND IN THE OF PAPER IN RESULTS IN THE VERY END !!!
