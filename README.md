@@ -22,7 +22,9 @@ THE 4 LEAN TESTS MADE FOR THIS SOLUTION YOU CAN RUN FOR YOURSEL=
 . I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
 
 How to Build and Verify Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the problem package navier-stokes (Article 9 of 9). Part of the phi-zero-formal test base: every theorem here is proved inside Lean 4 core with no sorry, no custom axiom, no native_decide.
-   TE PROBLEM =
+
+   =THE PROBLEM =
+
 
 
 .THI IS THE SOLUTION TO NAVIER STROKES SOLVED VIA THE GHOST EQUATION AGAINST (Vs-OPENAI)-OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM= alcançou 100% de precisão no  Relatório de Auditoria  do código Lean versão 4.14.0. -SEM DESCULPA- Visite meu GitHub para conferir em: <a href="https://github.com/klarkmario-svg/NAVIER-STOKES-SOLVED-VIA-THE-GHOST-EQUATION-Vs-OPENAI--OPENAI-S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM">https://github.com/klarkmario-svg/NAVIER-STOKES-SOLVED-VIA-THE-GHOST-EQUATION-Vs-OPENAI--OPENAI-S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM</a>
