@@ -7,7 +7,13 @@ THE OPEN IA FAILS EIN SEVERAL POINT 1-DONT BUILT MATH HUMAN CANN UDERSTAND ,2 DO
 
  
                                                                                     ATENTION
-!!!!!!Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay and nothing more!!!!!!!! in the 'main'  you will see previous test . it test the cetral thedis too ond the full theory at the same time .
+BELLOW YOU WILL RAD HOW TO RUN THE LEAN TES BY YOUR SELF AND THE THEEORY USED TO SOLVE THE PROBBLE   
+ .
+ 
+                                                                                    ATENTION
+                                                                                    ATENTION
+																			=THE TWOO VERSIONS OF THE SAME TEST=
+1=SHORT VERSION= Some people pointed out that I didn’t use Clay’s official questions, so I’ve generated a new test suite using those questions verbatim. The files located outside the folder are from the previous test, which focused on the theory and the theses themselves. The files inside the `TEST_LEAN_WITH_OFICIAL_QUESTIONS` folder contain the direct, specific questions exactly as required by Clay and nothing more 2 =FULLTEST= in the 'MAIN'  you will see previous test . it test the central thesis too ond the full theory at the same time .
 
  
       IF YOU SUBMIT THIS MATERIAL TO AN IA ASK IT DEP ANALSE , ONOTONLY SPERFICIAL READING AVOIND IA MEADE MISTAKES
@@ -16,8 +22,13 @@ THE OPEN IA FAILS EIN SEVERAL POINT 1-DONT BUILT MATH HUMAN CANN UDERSTAND ,2 DO
 
  !!!TO BETTER UNDERSAND THE MATH SOLUTION PLEASE READ THE TEXTBELLOW , THR 'PAPER' AND MANUALS V0 E V1 OF PHI ZERO ANDGHOST EQUATION FOUDATIONS::'Manual__Foundation' DOCS. FOCUS IN THE DEMONSTTRED SECTIONS AND IN THE OF PAPER IN RESULTS IN THE VERY END !!!
 
-THE 4 LEAN TESTS MADE FOR THIS SOLUTION YOU CAN RUN FOR YOURSEL=
-4 TESTS WERE MADE USING LEAN CODE CLNNING THIS REPOITORY UUI IA OR USING A IN YOUUR PC:
+THE 6 LEAN TESTS MADE FOR THIS SOLUTION YOU CAN RUN FOR YOURSEL=
+6 TESTS WERE MADE USING LEAN CODE CLNNING THIS REPOITORY UUI IA OR USING A IN YOUUR PC:
+
+THE 6 LEAN TESTS MADE FOR THIS SOLUTION YOU CAN RUN FOR YOURSEL=
+6 TESTS WERE MADE USING LEAN CODE CLNNING THIS REPOITORY UUI IA OR USING A IN YOUUR PC:
+
+#0 CLONING THE REPOSITORY AND CHECKIN IN YOU PC
 
 #1 USING THE PAPER ONLY — we submitted only the article (the full PDF, at the very end of this page) to an AI, and the AI generated the Lean itself and tested it.
 
