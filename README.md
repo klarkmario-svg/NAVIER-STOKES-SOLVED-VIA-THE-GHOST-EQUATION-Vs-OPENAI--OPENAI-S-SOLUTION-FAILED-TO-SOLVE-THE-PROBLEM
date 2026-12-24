@@ -1,5 +1,10 @@
        Formal Verification of 3D Navier–Stokes Regularity via Phi-Zero Mathematics in Lean 4
              AGAINST (Vs-OPENAI)-OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM
+			 Formal Verification of the Beal Conjecture via Phi-Zero Mathematics in Lean 4
+
+Citation & License
+
+• Source Code (.lean): Licensed under the Apache License 2.0 (LICENSE). • Manuscript (paper.pdf): Copyright © 2026 L. M. de Oliveira. All rights reserved. L. M. de Oliveira (2026). Citation LEANDRO., M. D. O. (2026). SOLVING THE -NAVIER-STOKES- USING PHIZERO MATH AND THE GHOST EQUATION - (GHOST-EQUATION Vs-OPENAI'S CHAT GPT): -NAVIER-STOKES-SOLVED-VIA-THE-GHOST-EQUATION--WHY OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEMAND GHOST-EQUATION- DONT DONT FAIL?.  FULLY MATH EXPLAINNED AND 'LEAN 4' TESTED AND 100% ACCURACY PROVED. Zenodo. (2026).https://doi.org/10.5281/zenodo.24898066
 			 .
 			 WHY OPENIA'S CCHAT GPT AGENT'S(AND OTHERS LIKE ANTROPIC'S CLAUDE) FAILS TO SOLVE CLAY INSTITUTE MILENIUM MATH  PROBLEMS
 
