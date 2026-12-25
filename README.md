@@ -2,6 +2,9 @@
              AGAINST (Vs-OPENAI)-OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM
 			 Formal Verification of the Beal Conjecture via Phi-Zero Mathematics in Lean 4
 
+
+Note: If you submit this material to an AI, request an in-depth analysis—rather than just a superficial read — to help prevent errors on the AI's part.
+
 Citation & License
 
 • Source Code (.lean): Licensed under the Apache License 2.0 (LICENSE). • Manuscript (paper.pdf): Copyright © 2026 L. M. de Oliveira. All rights reserved. L. M. de Oliveira (2026). Citation LEANDRO., M. D. O. (2026). SOLVING THE -NAVIER-STOKES- USING PHIZERO MATH AND THE GHOST EQUATION - (GHOST-EQUATION Vs-OPENAI'S CHAT GPT): -NAVIER-STOKES-SOLVED-VIA-THE-GHOST-EQUATION--WHY OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEMAND GHOST-EQUATION- DONT DONT FAIL?.  FULLY MATH EXPLAINNED AND 'LEAN 4' TESTED AND 100% ACCURACY PROVED. Zenodo. (2026).https://doi.org/10.5281/zenodo.24898066
