@@ -51,19 +51,6 @@ THE 6 LEAN TESTS MADE FOR THIS SOLUTION YOU CAN RUN FOR YOURSEL=
 
 
 
-> **AUTHOR'S NOTE — OPENING - the ghost equation is the equation of everything-**
->
-> **The machine IS the equation** (Chapter 8 of *P versus NP*). The machine is also the pipe in Navier–Stokes, and it does not fail as a machine — if it did, the machine would not exist. The equation is also the energy/mass in Yang–Mills; and the pipe does not leak because the equation has velocity: when the pressure rises, the containment velocity of the fluid rises with it. Since the machine is contained in the equation itself, the equation contains in itself the control of the Turing machine.
->
-> **The equation contains all the primes** in its trail of movements, at points equal to the knight's move — which made it possible to exhibit and trace all the primes, integers, and infinitely many measured sizes: integer twins, fractional ones (0.097, 0.0097, 0.000…97), and the **intersticials** lying between the primes, whose existence Lean will prove (test planned for later). In Yang–Mills it also exhibits and reveals **the trajectory of the mass** — confirming **an infinity inside a finite**. These structures appear in all the papers as an extra note/text.
->
-> **The equation of everything.** As the equation of everything, it is also the pattern that forms leaves, branches, the shapes of rivers, DNA, galaxies, stars; all of spacetime and all of reality are contained in it — for it carries all contexts in itself. Therefore **each new context is also a solution to the P versus NP problem**; it is why Φ dilutes numbers, equalizes notable products, different terms, and masses that equalize at 1; and why **any mathematical problem can be solved with the ghost equation**.
->
-> **The mathematical Ouroboros.** It is also why AIs fail at the harder problems: they do not grasp the mathematical Ouroboros — an infinite system containing an infinite system in itself — and they do not accept that in divisions by zero such as 1/0 **no division is occurring**: there is nothing in the denominator, only the integer "one", badly represented. That is the beginning of understanding the infinity contained in the finite system: the mathematical Ouroboros derives extensively from it.
->
-> THAT'S THE MOTIVE AI CANT GO BEYOND , THAT'S MOTIVE TO BLACKOLES, THE DNA,PLNTS,RIVERS, FLOWERS FORMAT, GROWING, EVOOLUTION,  THE KEY OF THE UNIVERSE, THE GHOST EQUATION
-> 
-> THE AUTHOR.
 
    =THE PROBLEM =
 
@@ -706,6 +693,20 @@ Lack of human review and the Clay Institute’s rules
 
  the energy identity in its exact discrete form (monotone dissipation), the model of danger ω′ = ω² (ω_k = ω₀^(2^k), blow-up proved), the free branch ω_{k+1} = ω_k + ω_{k−1} (escalating, dominated, exceeding every bound), the brake branch (the ceiling kept at every step), the ceiling c ⊕ v = c with fixed points exactly ±c, the torsion rotation preserving the norm, the stabilizer (2Φ−1)² = 5 and the ghost recursion's exact beat (x + 1/x)² = x² + 2 + 1/x².
 
+
+> **AUTHOR'S NOTE — OPENING - the ghost equation is the equation of everything-**
+>
+> **The machine IS the equation** (Chapter 8 of *P versus NP*). The machine is also the pipe in Navier–Stokes, and it does not fail as a machine — if it did, the machine would not exist. The equation is also the energy/mass in Yang–Mills; and the pipe does not leak because the equation has velocity: when the pressure rises, the containment velocity of the fluid rises with it. Since the machine is contained in the equation itself, the equation contains in itself the control of the Turing machine.
+>
+> **The equation contains all the primes** in its trail of movements, at points equal to the knight's move — which made it possible to exhibit and trace all the primes, integers, and infinitely many measured sizes: integer twins, fractional ones (0.097, 0.0097, 0.000…97), and the **intersticials** lying between the primes, whose existence Lean will prove (test planned for later). In Yang–Mills it also exhibits and reveals **the trajectory of the mass** — confirming **an infinity inside a finite**. These structures appear in all the papers as an extra note/text.
+>
+> **The equation of everything.** As the equation of everything, it is also the pattern that forms leaves, branches, the shapes of rivers, DNA, galaxies, stars; all of spacetime and all of reality are contained in it — for it carries all contexts in itself. Therefore **each new context is also a solution to the P versus NP problem**; it is why Φ dilutes numbers, equalizes notable products, different terms, and masses that equalize at 1; and why **any mathematical problem can be solved with the ghost equation**.
+>
+> **The mathematical Ouroboros.** It is also why AIs fail at the harder problems: they do not grasp the mathematical Ouroboros — an infinite system containing an infinite system in itself — and they do not accept that in divisions by zero such as 1/0 **no division is occurring**: there is nothing in the denominator, only the integer "one", badly represented. That is the beginning of understanding the infinity contained in the finite system: the mathematical Ouroboros derives extensively from it.
+>
+> THAT'S THE MOTIVE AI CANT GO BEYOND , THAT'S MOTIVE TO BLACKOLES, THE DNA,PLNTS,RIVERS, FLOWERS FORMAT, GROWING, EVOOLUTION,  THE KEY OF THE UNIVERSE, THE GHOST EQUATION
+> 
+> THE AUTHOR.
 
 Overview
 
