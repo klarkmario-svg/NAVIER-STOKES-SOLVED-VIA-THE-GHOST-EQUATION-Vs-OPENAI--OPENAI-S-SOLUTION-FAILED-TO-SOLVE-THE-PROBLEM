@@ -1,4 +1,4 @@
-       Formal Verification of 3D Navier–Stokes Regularity via Phi-Zero Mathematics in Lean 4
+       Formal Verification of 4D Navier–Stokes Regularity via Phi-Zero Mathematics in Lean 4
              AGAINST (Vs-OPENAI)-OPENAI'S-SOLUTION-FAILED-TO-SOLVE-THE-PROBLEM
 			 Formal Verification of the Beal Conjecture via Phi-Zero Mathematics in Lean 4
 
