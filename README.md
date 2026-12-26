@@ -16,7 +16,7 @@ THE OPEN IA FAILS EIN SEVERAL POINT 1-DONT BUILT MATH HUMAN CANN UDERSTAND ,2 DO
 
  
                                                                                     ATENTION
-BELLOW YOU WILL RRAD HOW TO RUN THE LEAN TEST BY YOUR SELF AND THE THEORY USED TO SOLVE THE PROBLEM   
+BELLOW YOU WILL READ HOW TO RUN THE LEAN TEST BY YOUR SELF AND THE THEORY USED TO SOLVE THE PROBLEM   
  .
  
                                                                                     ATENTION
